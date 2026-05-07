@@ -1,0 +1,15 @@
+{
+  "openai_api_key": "",
+  "openai_model": "gpt-4.1-mini",
+  "answers_dir": "answers",
+  "logs_dir": "logs",
+  "confidence_threshold": 0.65,
+  "clipboard_check_interval_ms": 600,
+  "normalize_with_openai": true,
+  "max_question_chars": 2000,
+  "ignore_text_less_than_chars": 4,
+  "window_always_on_top": true,
+  "debug": true,
+  "hotkey_enabled": false,
+  "hotkey": "ctrl+shift+a"
+}
